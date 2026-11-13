@@ -5,7 +5,7 @@ function Weather({onSearch,search}) {
     return (
         <>
             <NavBar onSearch={onSearch}/>
-            <WeatherBody />
+            <WeatherBody search={search}/>
         </>
     );
 }

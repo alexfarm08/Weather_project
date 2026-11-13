@@ -30,7 +30,9 @@
 
 .current-details {
   display: flex;
-  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 2rem;
   margin-bottom: 3rem;
 }
 
@@ -86,6 +88,43 @@
 .forecast-card .card-temp {
   color: var(--text);
   font-weight: 600;
+}
+
+.weather-message {
+  max-width: 60rem;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+  font-size: 1.125rem;
+  color: var(--muted);
+}
+
+.forecast-card {
+  position: relative; /* anchors the powder badge */
+}
+
+.forecast-card .card-snow {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.forecast-card.powder {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.powder-badge {
+  position: absolute;
+  top: -0.7rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.1rem 0.7rem;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--text);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
 }
 
 @media (max-width: 800px) {
